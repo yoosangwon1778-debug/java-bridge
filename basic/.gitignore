@@ -28,3 +28,7 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### IntelliJ 설정 ### # Claude 수정: IDE 설정 파일을 git에서 제외
+.idea/
+*.iml
